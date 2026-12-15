@@ -2,243 +2,258 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#08060d">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08060d">
 
-  <title>Oli Chowdhury | Personal Portfolio</title>
+<title>OLI CHOWDHURY | Portfolio</title>
 
-  <meta name="description" content="The personal portfolio of Oli Chowdhury. A student from Bangladesh with a dream to become a Full-Stack Engineer.">
+<meta name="description" content="Oli Chowdhury - Student, dreamer and future Full-Stack Engineer from Bangladesh.">
 
-  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-  <!-- PRELOADER -->
-  <div class="loader" id="loader">
-    <h1>OLI<span>.</span></h1>
-    <p>ENTERING MY WORLD...</p>
+<!-- PRELOADER -->
+<div class="loader" id="loader">
+  <h1>OLI<span>.</span></h1>
+  <p>WELCOME TO MY WORLD</p>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+
+  <a href="#home" class="logo">OLI<span>.</span></a>
+
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+    ☰
+  </button>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#details">Details</a>
+    <a href="#dream">Dream</a>
   </div>
 
-  <!-- NAVBAR -->
-  <header class="navbar">
-    <a href="#home" class="brand">OLI<span>.</span></a>
+</nav>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+<!-- HERO -->
+<header class="hero" id="home">
 
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#details">Details</a>
-      <a href="#dream">Dream</a>
-    </nav>
-  </header>
+  <!-- BACKGROUND VIDEO: SEPARATE FILE -->
+  <video
+    class="hero-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    poster="assets/profile.jpg">
 
-  <main>
+    <source src="assets/background.mp4" type="video/mp4">
 
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
+  </video>
 
-      <video class="hero-video" autoplay muted loop playsinline poster="assets/profile.jpg">
-        <source src="assets/background.mp4" type="video/mp4">
-      </video>
+  <div class="hero-overlay"></div>
+  <div class="grain"></div>
 
-      <div class="hero-overlay"></div>
-      <div class="hero-grain"></div>
+  <div class="hero-content">
 
-      <div class="hero-content">
+    <!-- PROFILE PHOTO: SEPARATE FILE -->
+    <div class="profile reveal">
 
-        <!-- PROFILE -->
-        <div class="profile reveal">
-          <img src="assets/profile.jpg" alt="Oli Chowdhury profile photo">
-          <div>
-            <h3>OLI CHOWDHURY</h3>
-            <p>STUDENT · BANGLADESH</p>
-          </div>
-          <span class="online-dot"></span>
-        </div>
+      <img
+        src="assets/profile.jpg"
+        alt="Oli Chowdhury">
 
-        <p class="eyebrow reveal">WELCOME TO MY PERSONAL WORLD</p>
-
-        <h1 class="hero-title reveal">
-          I AM
-          <span>OLI.</span>
-        </h1>
-
-        <p class="hero-description reveal">
-          Just a student with big dreams.
-          Starting from zero, learning every day
-          and building my own future.
-        </p>
-
-        <div class="hero-buttons reveal">
-          <a href="#about" class="primary-btn">DISCOVER ME ↗</a>
-          <a href="#dream" class="secondary-btn">MY DREAM</a>
-        </div>
-
+      <div class="profile-info">
+        <h3>OLI CHOWDHURY</h3>
+        <p>STUDENT | BANGLADESH</p>
       </div>
 
-      <div class="hero-bottom">
-        <span>BASED IN BANGLADESH 🇧🇩</span>
-        <span>SCROLL TO EXPLORE ↓</span>
-      </div>
+      <span class="status-dot"></span>
 
-    </section>
+    </div>
 
-    <!-- ABOUT -->
-    <section class="section about" id="about">
+    <p class="eyebrow reveal">
+      WELCOME TO MY PERSONAL WORLD
+    </p>
 
-      <p class="section-label">01 / WHO AM I</p>
+    <h1 class="hero-title reveal">
+      I AM
+      <span>OLI.</span>
+    </h1>
 
-      <h2 class="about-title reveal">
-        I AM A STUDENT.
-        <span>I AM A DREAMER.</span>
-        I AM STARTING FROM ZERO.
-      </h2>
+    <p class="hero-text reveal">
+      I am Oli Chowdhury. A student from Bangladesh.
+      Starting from zero, dreaming big and building
+      my own future.
+    </p>
 
-      <div class="about-content reveal">
-        <div class="about-number">01</div>
+    <div class="hero-buttons reveal">
+      <a href="#about" class="btn-primary">
+        EXPLORE MY WORLD ↗
+      </a>
 
-        <p>
-          Hello! I am <strong>Oli Chowdhury</strong>.
-          I live in Bangladesh. I am a student who
-          believes in learning, dreaming and growing.
+      <a href="#dream" class="btn-outline">
+        MY DREAM
+      </a>
+    </div>
 
-          I may be starting from zero, but I believe
-          that zero can be the beginning of something
-          extraordinary.
+  </div>
 
-          My journey has just started.
-        </p>
-      </div>
+  <div class="hero-bottom">
+    <span>BASED IN BANGLADESH 🇧🇩</span>
+    <span>SCROLL TO EXPLORE ↓</span>
+  </div>
 
-    </section>
+</header>
 
-    <!-- PERSONAL DETAILS -->
-    <section class="section details" id="details">
+<!-- ABOUT -->
+<section class="section about" id="about">
 
-      <p class="section-label">02 / PERSONAL DETAILS</p>
+  <p class="section-label">01 / WHO AM I</p>
 
-      <h2 class="section-title reveal">
-        A LITTLE ABOUT <span>ME.</span>
-      </h2>
+  <h2 class="about-title reveal">
+    I AM A STUDENT.
+    <span>I AM A DREAMER.</span>
+    I AM STARTING FROM ZERO.
+  </h2>
 
-      <div class="details-grid">
+  <div class="about-description reveal">
 
-        <div class="detail-card reveal">
-          <span class="detail-icon">👤</span>
-          <p>MY NAME</p>
-          <h3>Oli Chowdhury</h3>
-        </div>
+    <span class="number">01</span>
 
-        <div class="detail-card reveal">
-          <span class="detail-icon">📚</span>
-          <p>EDUCATION</p>
-          <h3>Class 9</h3>
-        </div>
+    <p>
+      Hello! I am <strong>Oli Chowdhury</strong>.
+      I live in Bangladesh.
 
-        <div class="detail-card reveal">
-          <span class="detail-icon">🇧🇩</span>
-          <p>COUNTRY</p>
-          <h3>Bangladesh</h3>
-        </div>
+      I am a student and a dreamer.
+      I believe in learning, working hard
+      and making my future better.
 
-        <div class="detail-card reveal">
-          <span class="detail-icon">🏏</span>
-          <p>FAVORITE HOBBY</p>
-          <h3>Cricket</h3>
-        </div>
+      I am starting from zero, but I believe
+      zero can be the beginning of something great.
+    </p>
 
-        <div class="detail-card reveal">
-          <span class="detail-icon">🎮</span>
-          <p>FAVORITE GAME</p>
-          <h3>Free Fire</h3>
-        </div>
+  </div>
 
-        <div class="detail-card reveal">
-          <span class="detail-icon">💜</span>
-          <p>FAVORITE COLOR</p>
-          <h3>Purple</h3>
-        </div>
+</section>
 
-      </div>
+<!-- DETAILS -->
+<section class="section details" id="details">
 
-    </section>
+  <p class="section-label">02 / PERSONAL DETAILS</p>
 
-    <!-- DREAM -->
-    <section class="dream-section" id="dream">
+  <h2 class="section-title reveal">
+    A LITTLE ABOUT <span>ME.</span>
+  </h2>
 
-      <div class="dream-overlay"></div>
+  <div class="details-grid">
 
-      <div class="dream-content reveal">
+    <div class="detail-card reveal">
+      <span>👤</span>
+      <small>MY NAME</small>
+      <h3>Oli Chowdhury</h3>
+    </div>
 
-        <p class="section-label">03 / MY BIGGEST DREAM</p>
+    <div class="detail-card reveal">
+      <span>📚</span>
+      <small>EDUCATION</small>
+      <h3>Class 9</h3>
+    </div>
 
-        <h2>
-          FROM ZERO
-          <span>TO ENGINEER.</span>
-        </h2>
+    <div class="detail-card reveal">
+      <span>🇧🇩</span>
+      <small>COUNTRY</small>
+      <h3>Bangladesh</h3>
+    </div>
 
-        <p>
-          My dream is to become a skilled Full-Stack
-          Engineer with pride, dignity and respect.
+    <div class="detail-card reveal">
+      <span>🏏</span>
+      <small>FAVORITE HOBBY</small>
+      <h3>Cricket</h3>
+    </div>
 
-          I want to learn, build amazing things
-          and create a future that makes me proud.
-        </p>
+    <div class="detail-card reveal">
+      <span>🎮</span>
+      <small>FAVORITE GAME</small>
+      <h3>Free Fire</h3>
+    </div>
 
-        <div class="dream-tag">
-          <span>MY FUTURE</span>
-          <span>MY RESPONSIBILITY</span>
-          <span>MY JOURNEY</span>
-        </div>
+    <div class="detail-card reveal">
+      <span>💜</span>
+      <small>FAVORITE COLOR</small>
+      <h3>Purple</h3>
+    </div>
 
-      </div>
+  </div>
 
-    </section>
+</section>
 
-    <!-- MOTTO -->
-    <section class="motto-section">
+<!-- DREAM -->
+<section class="dream-section" id="dream">
 
-      <p class="section-label">04 / MY MOTTO</p>
+  <div class="dream-content reveal">
 
-      <h2 class="reveal">
-        EVERY GREAT JOURNEY
-        <span>STARTS FROM ZERO.</span>
-      </h2>
+    <p class="section-label">03 / MY DREAM</p>
 
-      <p class="motto-caption">
-        THIS IS JUST THE BEGINNING.
-      </p>
+    <h2>
+      FROM ZERO
+      <span>TO ENGINEER.</span>
+    </h2>
 
-    </section>
+    <p>
+      My dream is to become a skilled Full-Stack
+      Engineer with pride, dignity and respect.
 
-    <!-- FOOTER -->
-    <footer class="footer">
+      I want to learn new things, build amazing
+      projects and create a future that makes
+      me proud.
+    </p>
 
-      <a href="#home" class="brand">OLI<span>.</span></a>
+    <div class="dream-tags">
+      <span>LEARN</span>
+      <span>BUILD</span>
+      <span>GROW</span>
+    </div>
 
-      <p>MADE WITH 💜 BY OLI CHOWDHURY</p>
+  </div>
 
-      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+</section>
 
-      <small>© 2026 OLI CHOWDHURY. ALL RIGHTS RESERVED.</small>
+<!-- MOTTO -->
+<section class="motto">
 
-    </footer>
+  <p class="section-label">04 / MY MOTTO</p>
 
-  </main>
+  <h2 class="reveal">
+    EVERY GREAT JOURNEY
+    <span>STARTS FROM ZERO.</span>
+  </h2>
 
-  <script src="script.js"></script>
+  <p>THIS IS JUST THE BEGINNING.</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <a href="#home" class="logo">OLI<span>.</span></a>
+
+  <p>MADE WITH 💜 BY OLI CHOWDHURY</p>
+
+  <a href="#home">BACK TO TOP ↑</a>
+
+  <small>© 2026 OLI CHOWDHURY</small>
+
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
