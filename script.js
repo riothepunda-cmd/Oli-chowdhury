@@ -1,8 +1,8 @@
 
-// =============================
+// ===============================
 // OLI CHOWDHURY PORTFOLIO
 // JAVASCRIPT
-// =============================
+// ===============================
 
 // PAGE LOADER
 
@@ -17,14 +17,16 @@ window.addEventListener("load", () => {
 
 // NAVBAR SCROLL EFFECT
 
-const navbar = document.querySelector(".navbar");
+const navbar = document.getElementById("navbar");
 
 window.addEventListener("scroll", () => {
+
   if (window.scrollY > 50) {
     navbar.classList.add("scrolled");
   } else {
     navbar.classList.remove("scrolled");
   }
+
 });
 
 
@@ -34,29 +36,47 @@ const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", () => {
+
   navLinks.classList.toggle("active");
+
+  const isOpen = navLinks.classList.contains("active");
+
+  menuBtn.setAttribute("aria-expanded", isOpen);
+
 });
 
 
-// CLOSE MENU AFTER CLICK
+// CLOSE MENU WHEN CLICKED
 
 document.querySelectorAll(".nav-links a").forEach(link => {
+
   link.addEventListener("click", () => {
+
     navLinks.classList.remove("active");
+    menuBtn.setAttribute("aria-expanded", "false");
+
   });
+
 });
 
 
 // SCROLL REVEAL ANIMATION
 
 const observer = new IntersectionObserver(
-  (entries) => {
+  (entries, observer) => {
+
     entries.forEach(entry => {
+
       if (entry.isIntersecting) {
+
         entry.target.classList.add("show");
+
         observer.unobserve(entry.target);
+
       }
+
     });
+
   },
   {
     threshold: 0.12
@@ -68,38 +88,18 @@ document.querySelectorAll(".reveal").forEach(element => {
 });
 
 
-// SMOOTH ANCHOR NAVIGATION
-
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-
-  anchor.addEventListener("click", function(event) {
-
-    const target = document.querySelector(
-      this.getAttribute("href")
-    );
-
-    if (target) {
-      event.preventDefault();
-
-      target.scrollIntoView({
-        behavior: "smooth",
-        block: "start"
-      });
-    }
-
-  });
-
-});
-
-
-// BACKGROUND VIDEO FALLBACK
+// VIDEO ERROR CHECK
 
 const video = document.querySelector(".hero-video");
 
 if (video) {
+
   video.addEventListener("error", () => {
-    console.log(
-      "Background video could not be loaded. Check assets/background.mp4"
+
+    console.warn(
+      "Video not found. Check assets/background.mp4"
     );
+
   });
+
 }
